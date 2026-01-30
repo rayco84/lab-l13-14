@@ -1,7 +1,7 @@
 {
-  "name": "lab-l13-frontend",
+  "name": "lab-l13-14-frontend",
   "version": "1.0.0",
-  "description": "Lab L13: Frontend",
+  "description": "Lab L13-14: Frontend",
   "scripts": {
     "start": "vite",
     "build": "vite build",

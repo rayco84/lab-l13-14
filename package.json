@@ -1,7 +1,7 @@
 {
-  "name": "lab-l12",
+  "name": "lab-l14",
   "version": "1.0.0",
-  "description": "Lab L-13: Creating a Topic Manager for File Storage Commitment Tracking with UI Integration",
+  "description": "Lab L-14: Creating a Lookup Service for File Storage Commitment Queries",
   "main": "index.js",
   "scripts": {
     "lars": "lars",
